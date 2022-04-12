@@ -43,7 +43,7 @@ lessons:
 
 Lets create a simple class with name `Coding class`, id `cd1`, `jd1` as the teacher and it will be going in `1b` cabinet:
 ```yml
-cd1: [jd1, Coding classm 1b]
+cd1: [jd1, Coding class, 1b]
 ```
 
 That's all about declaring. Now is the hardest part: Building a schedule.
